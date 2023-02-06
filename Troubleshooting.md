@@ -28,7 +28,7 @@ To check if this case applies to you, close Steam and run the following in a ter
 
 If this works, then you have a working command line. Now close Steam and run the same command while you are streaming **Desktop** directly via Moonlight. If the game does not launch (only **Home** page is shown), you are affected by this issue.
 
-## Controller input is not working
+## [Windows] Controller input is not working
 
 This is a Sunshine or Moonlight issue. If migrating from Sunshine version <0.17, they recommend to do a complete reinstall. Otherwise try reinstalling `ViGEmBus` or asking on their Discord for support.
 
