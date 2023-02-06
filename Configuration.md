@@ -8,17 +8,20 @@ On Linux the configuration file is located in `$XDG_CONFIG_HOME/moondeckbuddy` o
 
 ## Settings
 
-### Port (default: 59999)
+### Port
+`default: 59999`
 
 The port to be opened by the app for communication.
 
-### Logging rules (default: "")
+### Logging rules
+`default: ""`
 
 Can be used to enable/disable logging for various categories.
 
 By default, Buddy logs information that is of severity **INFO** or above. To enable Buddy's debug logs, set the parameter value to `"buddy.*.debug=true"`.
 
-### Handled displays (default: [])
+### Handled displays
+`default: []`
 
 #### Windows
 
@@ -32,7 +35,7 @@ By default, Buddy will change resolution for the **default** screen of the **def
 
 Here you can override the screen choice, with a list of screen names that you want to change resolution for instead.
 
-Note: in the Buddy's configuration the screen is refered to as a display due to different concepts between X11 and Windows. Buddy will always work with the default display from the environment.
+Note: in the Buddy's configuration the screen is referred to as a display due to different concepts between X11 and Windows. Buddy will always work with the default display from the environment.
 
 #### Linux (Wayland)
 
