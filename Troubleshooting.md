@@ -27,15 +27,3 @@ To check if this case applies to you, close Steam and run the following in a ter
 `"<path_to_steam_exe>" -bigpicture -applaunch <some_app_id>`
 
 If this works, then you have a working command line. Now close Steam and run the same command while you are streaming **Desktop** directly via Moonlight. If the game does not launch (only **Home** page is shown), you are affected by this issue.
-
-## [Windows] Controller input is not working
-
-This is a Sunshine or Moonlight issue. If migrating from Sunshine version <0.17, they recommend to do a complete reinstall. Otherwise try reinstalling `ViGEmBus` or asking on their Discord for support.
-
-## Failed to find application MoonDeckStream
-
-Make sure the [Sunshine setup](https://github.com/FrogTheFrog/moondeck-buddy/wiki/Sunshine-setup) step has been completed.
-
-In some rare cases the app list is not synced between Sunshine and Moonlight. Manually verify that MoonDeckStream is in the app list, otherwise forget the host and add it again.
-
-If you have multiple host sharing very similar name where only difference is lower-case and upper-case letters, Moonlight might also select an incorrect one to start the stream with.
