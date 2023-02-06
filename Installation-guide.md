@@ -17,7 +17,7 @@ Verify that the app is running:
 ### Step 4
 
 Add MoonDeckStream to the Sunshine Apps List (or GFE while it's still kicking).
-See below for more info.
+See [Sunshine setup](https://github.com/FrogTheFrog/moondeck-buddy/wiki/Sunshine-setup) for more info.
 
 ### Step 5 (optional)
 
