@@ -1,12 +1,12 @@
 # Windows
 
-### Step 1 (optional)
+### Step 1
 
 Install the latest [redistributables](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) for Windows.
 
 ### Step 2
 
-Go to the [Releases](https://github.com/FrogTheFrog/moondeck-buddy/releases) page and grab the latest release. Either the installer or semi-portable (because it needs redistributables from the previous tep) version will do.
+Go to the [Releases](https://github.com/FrogTheFrog/moondeck-buddy/releases) page and grab the latest release.
 
 ### Step 3
 
