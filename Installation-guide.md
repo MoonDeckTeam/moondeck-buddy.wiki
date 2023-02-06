@@ -14,20 +14,20 @@ Verify that the app is running:
 
 ![image](https://user-images.githubusercontent.com/22381748/217055366-7f0b643d-b238-4596-ade7-e8f94d3683d6.png)
 
-### Step 4 (optional)
+### Step 4
+
+Add MoonDeckStream to the Sunshine Apps List (or GFE while it's still kicking).
+See below for more info.
+
+### Step 5 (optional)
 
 If MoonDeckBuddy is unreachable from outside the PC, whitelist it in Windows' firewall.
 
-### Step 5 (optional)
+### Step 6 (optional)
 
 Enable autostart by clicking on the icon (right-click) and selecting the following option:
 
 ![image](https://user-images.githubusercontent.com/22381748/217055453-71f3a968-d464-4ddf-aa9f-378530a20056.png)
-
-#### Step 6
-
-Add MoonDeckStream to the Sunshine Apps List (or GFE while it's still kicking).
-See below for more info.
 
 ## Linux
 
