@@ -2,7 +2,7 @@
 
 All you have to do is to add a new app with the following:
 
-* "**Application Name**" field set as **MoonDeckStream** (no other name will do)
+* "**Application Name**" field set as **MoonDeckStream** (default). You can also customize which application name to use in MoonDeck settings in case you would like to have specialized "do/undo" logic.
 * "**Command**" field set to the `MoonDeckStream` executable, using the installation folder created during Moondeck Buddy's setup. For instance, on Windows, the default should be `C:\Users\username\AppData\Local\Programs\MoonDeckBuddy\bin\MoonDeckStream.exe`.
 
 Bellow an example of the required settings using a non-standard installation path:
