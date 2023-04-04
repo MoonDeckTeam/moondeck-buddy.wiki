@@ -41,6 +41,15 @@ Note: in the Buddy's configuration the screen is referred to as a display due to
 
 Resolution change not supported yet as the [API](https://wayland.app/protocols/wlr-output-management-unstable-v1) is not mature enough and the compositor support is lacking.
 
-#### Finding the display names
+##### Finding the display names
 
 You can enable the debug mode to check what displays are available as they are printed when trying to change resolution.
+
+### Sunshine apps filepath
+`default: ""`
+
+Specifies where to find the `apps.json` file from Sunshine.
+
+If the value is left empty (default):
+* on Windows the registry will be checked for possible Sunshine installation directory;
+* on Linux the default config location is used as a fallback (`$XDG_CONFIG_HOME/sunshine` or `~/.config/sunshine`).
