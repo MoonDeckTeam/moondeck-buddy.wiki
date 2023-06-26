@@ -6,7 +6,7 @@ Install the latest [redistributables](https://learn.microsoft.com/en-us/cpp/wind
 
 ### Step 2
 
-Go to the [Releases](https://github.com/FrogTheFrog/moondeck-buddy/releases) page and grab the latest release.
+Go to the [Releases](https://github.com/FrogTheFrog/moondeck-buddy/releases) page and grab the latest 7z or exe (installer) release.
 
 ### Step 3
 
@@ -31,7 +31,34 @@ Enable autostart by clicking on the icon (right-click) and selecting the followi
 
 ## Linux
 
-You'll need to compile it for now :D, check Github's build workflow for linux.
+### Step 1
+
+Go to the [Releases](https://github.com/FrogTheFrog/moondeck-buddy/releases) page and grab the latest AppImage release.
+
+### Step 2
+
+Setup the AppImage however you want or just apply `chmod +x` to the file.
+
+#### Note about binaries
+
+The AppImage contains 2 binaries `MoonDeckBuddy` and `MoonDeckStream`. By default, when executing `MoonDeckBuddy.AppImage` the `MoonDeckBuddy` binary is executed.
+
+A specific binary can be executed like this:
+```
+$ MoonDeckBuddy.AppImage --exec MoonDeckBuddy  # This will invoke MoonDeckBuddy binary
+$ MoonDeckBuddy.AppImage --exec MoonDeckStream # This will invoke MoonDeckStream binary
+```
+
+Another option is to create a symlink that contains the correct binary name. For example:
+```
+$ ln -s <some_path>/MoonDeckBuddy.AppImage ./MoonDeckStream
+$ ./MoonDeckStream # This will invoke MoonDeckStream binary
+```
+
+### Step 3
+
+Add MoonDeckStream to the Sunshine Apps List.
+See [Sunshine setup](https://github.com/FrogTheFrog/moondeck-buddy/wiki/Sunshine-setup) for more info.
 
 ## Note about autostart
 
