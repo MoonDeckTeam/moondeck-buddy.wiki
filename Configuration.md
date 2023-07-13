@@ -58,3 +58,15 @@ If the value is left empty (default):
 `default: false`
 
 If set to `true`, the Buddy will try to put the PC into hibernation mode if it is available. Otherwise it will try to suspend the PC as usual.
+
+### Ssl Protocol
+`default: "SecureProtocols"`
+
+Allows to set the SSL protocol that is used by Buddy server. Some systems have problems when using the latest TLS version, so with this option one can downgrade the version.
+
+Possible values:
+- `SecureProtocols` - whatever the Qt Framework deems as secure;
+- `TlsV1_2`;
+- `TlsV1_2OrLater`;
+- `TlsV1_3`;
+- `TlsV1_3OrLater`.
