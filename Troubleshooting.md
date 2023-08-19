@@ -1,18 +1,64 @@
-Also check MoonDeck's [wiki](https://github.com/FrogTheFrog/moondeck/wiki)!
+## [SteamDeck] Black borders/Strange resolution/Strange scaling
 
-## No audio on fresh stream
+This issue mostly haunts people using external displays.
 
-Sunshine can sometimes default to using "Steam Streaming Speakers" as the default virtual sink.
+Instead of a correctly scaled image like this:
+![image](../.github/assets/scaling-good.png)
 
-When Steam is started and if the audio device is set to "Steam Streaming Speakers", it resets the audio device to the system's default one (for whatever reason). Simply put, you'll have no audio when you start streaming.
+You might end up with some black borders or otherwise cropped image:
+![image](../.github/assets/scaling-bad.png)
 
-The solution is to use a virtual sink other than "Steam Streaming Speakers" in Sunshine. It can be the same sink as your actual audio device if it is turned off during stream or any other virtual sink. For example, [VB-CABLE Virtual Audio Device](https://vb-audio.com/Cable/) works nicely as a virtual sink for Sunshine.
+### So far, there are 2 known sources of this issue:
 
-![image](https://user-images.githubusercontent.com/22381748/217065559-395f4f1b-1780-43e8-aefc-cc79ec3ea3bd.png)
+#### Issue 1
 
-## [Linux] Buddy does not detect shader compilation
+The external display is selected as a primary one. For some reason this can really mess with Gamescope if MoonDeck tries to pass custom resolution to Moonlight. Disabling the "pass to Moonlight" option in MoonDeck resolves this, but the other benefits are also gone. Unless Valve fixes this, the real solution is to have SteamDeck screen as primary display.
 
-Vulkan shader compilation puts the detection algorithm into a limbo state, where it is waiting for the game to start, however the Steam does not report the game as running or updating. MoonDeck will timeout after some time saying that the game has failed to start. There is no good solution known at the moment how to detect this that would not give false-positive detection. If this happens to you just start the MoonDeck stream again.
+#### Issue 2
+
+The Moonlight's display resolution used by Gamescope is set to anything other than the actual display size. It should at **least** be set to native: 
+![image](../.github/assets/scaling-native.png)
+
+##### MoonDeck already helps you with this!
+
+MoonDeck already tries to select the best resolution for Steam games (check the `Host Settings` tab in the plugin).
+
+For Sunshine apps, MoonDeck allows to set the display resolution for all imported apps at once with a click of a button!
+
+## [SteamDeck] Failed to find application MoonDeckStream
+
+Make sure the [Sunshine setup](./Sunshine-setup.md) step has been completed.
+
+If it still does not work, it could be one of the following:
+* Restart Sunshine (yes, it really helps sometimes).
+* In some rare cases the app list is not synced between Sunshine and Moonlight. Manually verify that MoonDeckStream is in the app list, otherwise forget the host and add it again.
+* If you have multiple host sharing very similar name where only difference is lower-case and upper-case letters, Moonlight might also select an incorrect one to start the stream with.
+* You still have Nvidia Gamestream enabled and the Moonlight tries to connect it instead of Sunshine.
+
+## [Windows] Controller input is not working
+
+This is a Sunshine or Moonlight issue. If migrating from Sunshine version <0.17, they recommend to do a complete reinstall. Otherwise try reinstalling `ViGEmBus` (on Windows) or asking on their Discord for support.
+
+## [Windows|Linux] Buddy appears offline/cannot be paired
+
+### Make sure that Buddy server is up and running.
+
+Enter the following on the host PC in a web browser (assuming that you did not change the port):
+`https://localhost:59999/apiVersion`
+
+You should see something along the lines of:
+![image](../.github/assets/cert-error.png)
+
+This means that everything is OK **if** it is complaining about self signed certificate.
+
+#### ERR_SSL_VERSION_OR_CIPHER_MISMATCH
+
+If you're getting this error code instead, you need to downgrade the SSL protocol version to TLS 1.2 (see [Buddy configuration](./Buddy-configuration.md) page). Don't forget to restart Buddy afterwards!
+
+### Make sure that Buddy is not blocked by the firewall
+
+Either add a firewall rule or make sure you have clicked "allow" when the Buddy was first launched.
+Buddy should reachable on SteamDeck's web browser by entering `https://<host_ip>:<buddy_port>/apiVersion` (see section above on how the page should look like).
 
 ## [Windows] Steam's Big Picture mode is launched, but not the game
 

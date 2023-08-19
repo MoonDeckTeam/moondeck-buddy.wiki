@@ -12,12 +12,12 @@ Go to the [Releases](https://github.com/FrogTheFrog/moondeck-buddy/releases) pag
 
 Verify that the app is running:
 
-![image](https://user-images.githubusercontent.com/22381748/217055366-7f0b643d-b238-4596-ade7-e8f94d3683d6.png)
+![tray-icon](../.github/assets/tray-icon-win.png)
 
 ### Step 4
 
 Add MoonDeckStream to the Sunshine Apps List (or GFE while it's still kicking).
-See [Sunshine setup](https://github.com/FrogTheFrog/moondeck-buddy/wiki/Sunshine-setup) for more info.
+See [Sunshine setup](./Sunshine-setup.md) page for more info.
 
 ### Step 5 (optional)
 
@@ -27,7 +27,7 @@ If MoonDeckBuddy is unreachable from outside the PC, whitelist it in Windows' fi
 
 Enable autostart by clicking on the icon (right-click) and selecting the following option:
 
-![image](https://user-images.githubusercontent.com/22381748/217055453-71f3a968-d464-4ddf-aa9f-378530a20056.png)
+![startup-option](../.github/assets/startup-option-win.png)
 
 ## Linux
 
@@ -57,8 +57,20 @@ $ ./MoonDeckStream # This will invoke MoonDeckStream binary
 
 ### Step 3
 
+Verify that the app is running (reused image from Windows :/):
+
+![tray-icon](../.github/assets/tray-icon-linux.png)
+
+### Step 4
+
 Add MoonDeckStream to the Sunshine Apps List.
-See [Sunshine setup](https://github.com/FrogTheFrog/moondeck-buddy/wiki/Sunshine-setup) for more info.
+See [Sunshine setup](./Sunshine-setup.md) page for more info.
+
+### Step 5 (optional)
+
+Enable autostart by clicking on the icon (right-click) and selecting the following option:
+
+![startup-option](../.github/assets/startup-option-linux.png)
 
 ## Note about autostart
 
