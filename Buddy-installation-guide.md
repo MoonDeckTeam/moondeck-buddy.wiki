@@ -35,7 +35,7 @@ Enable autostart by clicking on the icon (right-click) and selecting the followi
 
 ### Step 1
 
-Install the [moondeckbuddy-appimage](https://aur.archlinux.org/packages/moondeckbuddy-appimage) through the Arch User Repository (AUR).
+Install the [moondeckbuddy](https://aur.archlinux.org/packages/moondeckbuddy) package through the Arch User Repository (AUR).
 
 ### Step 2
 
